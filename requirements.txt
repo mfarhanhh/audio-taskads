@@ -1,0 +1,8 @@
+# Dashboard UrbanSound8K - jalankan: pip install -r requirements.txt
+streamlit>=1.46        # st.navigation/st.Page, st.context.theme
+plotly>=5.20
+pandas>=2.0
+numpy>=1.26
+scikit-learn>=1.4      # model di halaman "Coba audio"
+librosa>=0.10          # ekstraksi fitur audio unggahan
+soundfile>=0.12        # pembaca WAV/FLAC/OGG (MP3 butuh libsndfile >= 1.1)
